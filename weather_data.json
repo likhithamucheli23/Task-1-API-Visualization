@@ -1,0 +1,27 @@
+[
+    {
+        "City": "New York",
+        "Temperature (\u00b0C)": 3.3,
+        "Wind Speed (km/h)": 29.2
+    },
+    {
+        "City": "London",
+        "Temperature (\u00b0C)": 13.3,
+        "Wind Speed (km/h)": 10.8
+    },
+    {
+        "City": "Tokyo",
+        "Temperature (\u00b0C)": 6.9,
+        "Wind Speed (km/h)": 4.2
+    },
+    {
+        "City": "Sydney",
+        "Temperature (\u00b0C)": 20.5,
+        "Wind Speed (km/h)": 5.9
+    },
+    {
+        "City": "Cairo",
+        "Temperature (\u00b0C)": 20.2,
+        "Wind Speed (km/h)": 9.2
+    }
+]
